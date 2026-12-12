@@ -1,2 +1,0 @@
-lint:
-  npx playwright test
